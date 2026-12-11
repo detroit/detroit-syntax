@@ -1,5 +1,11 @@
 = Detroit Syntax Tool
 
+== Moved into Detroit
+
+This repository's code and history are now in the Detroit repository,
+under {plugins/detroit-syntax}[https://github.com/detroit/detroit/tree/master/plugins/detroit-syntax]. Its release tags there are named detroit-syntax-VERSION.
+This repository is archived.
+
 
 == DESCRIPTION
 
